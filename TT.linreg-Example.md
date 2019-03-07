@@ -26,7 +26,7 @@ with open('my_values', 'r') as myfile:
     data = myfile.read().replace(',', '.').replace('\n', ',').replace('	', ',')
 
 datarray = data.split(',')
-array = np.array([float(i) for i in datarraya[:-1]])
+array = np.array([float(i) for i in datarray[:-1]])
 ```
 Combining our values with uncertainties.
 
