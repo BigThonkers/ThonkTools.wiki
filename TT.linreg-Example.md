@@ -67,7 +67,7 @@ plt.rcParams["figure.figsize"] = fig_size
 plt.xlabel(r'$x\,[\mathrm{unit}]$')
 plt.ylabel(r'$y\,[\mathrm{unit}]$')
 plt.title('My beautiful graph')
-plt.savefig(fname='graph.png', dpi=300)
+plt.savefig(fname='graph.pdf')
 
 plt.show()
 ```
