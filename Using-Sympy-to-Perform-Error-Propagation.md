@@ -1,4 +1,4 @@
-First, import the necessary packages:
+First, import the necessary functions from Sympy:
 ```py
 from sympy import symbols, diff, latex
 ```
