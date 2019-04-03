@@ -11,9 +11,9 @@ If you'd like one of these values to have an index, change the string according 
 ```py
 x, y, z = symbols('x_a, y_b, z_c')
 ```
-To derive and print the LaTeX code, use the symbols above and whatever function you want to use. In this example, we'll use ```a * b * c```:
+To derive and print the LaTeX code, use the symbols above and whatever function you want to use. In this example, we'll use ```x * y * z```:
 ```py
-derivation = diff(a * b * c, a)
+derivation = diff(x * y * z, x)
 latex_code = latex(derivation)
 print(latex_code)
 ```
