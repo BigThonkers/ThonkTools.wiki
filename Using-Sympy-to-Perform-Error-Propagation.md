@@ -1,7 +1,6 @@
 First, import the necessary packages:
 ```py
 from sympy import symbols, diff, latex
-import sympy as sp
 ```
 Now, establish the symbols to be used:
 ```py
